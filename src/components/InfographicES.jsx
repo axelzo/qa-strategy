@@ -205,9 +205,10 @@ export default function InfographicES() {
 
         {/* ── CORE MESSAGE ── */}
         <section style={{
-          display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 20, marginBottom: 56,
+          display: "flex", flexWrap: "wrap", gap: 20, marginBottom: 56,
         }}>
           <div style={{
+            flex: "1 1 280px",
             padding: "32px 28px", borderRadius: 16,
             background: `linear-gradient(135deg, ${COLORS.accent}12, ${COLORS.accent}05)`,
             border: `1px solid ${COLORS.accent}25`,
@@ -228,6 +229,7 @@ export default function InfographicES() {
           </div>
 
           <div style={{
+            flex: "1 1 280px",
             padding: "32px 28px", borderRadius: 16,
             background: `linear-gradient(135deg, ${COLORS.gold}12, ${COLORS.gold}05)`,
             border: `1px solid ${COLORS.gold}25`,

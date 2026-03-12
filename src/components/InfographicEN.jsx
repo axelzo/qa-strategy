@@ -192,8 +192,9 @@ export default function InfographicEN() {
         </section>
 
         {/* ── MANUAL vs. AUTOMATION ── */}
-        <section style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 18, marginBottom: 52 }}>
+        <section style={{ display: "flex", flexWrap: "wrap", gap: 18, marginBottom: 52 }}>
           <div style={{
+            flex: "1 1 280px",
             padding: "30px 26px", borderRadius: 16, background: C.white,
             border: `1px solid ${C.warmGrayLight}`, boxShadow: "0 2px 12px #00000006",
             borderLeft: `4px solid ${C.orange}`,
@@ -214,6 +215,7 @@ export default function InfographicEN() {
           </div>
 
           <div style={{
+            flex: "1 1 280px",
             padding: "30px 26px", borderRadius: 16, background: C.white,
             border: `1px solid ${C.warmGrayLight}`, boxShadow: "0 2px 12px #00000006",
             borderLeft: `4px solid ${C.charcoal}`,
